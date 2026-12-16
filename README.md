@@ -1,4 +1,6 @@
-# CySec
+<p align="center">
+  <img src="logo.png" alt="CySec" width="400">
+</p>
 
 **Diagnóstico inicial y seguimiento de ciberseguridad para PyMEs**
 
